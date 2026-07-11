@@ -122,7 +122,19 @@
       "password": "123",
       "PhoneNum": "123456789",
       "Branch": "CSE"
+    },
+    {
+      "Name": "Nithya",
+      "PhoneNum": "8143603538",
+      "Branch": "CSE",
+      "id": "S6oDf2ZvW1Y"
+    },
+    {
+      "Name": "Nithya",
+      "PhoneNum": "8143603538",
+      "Branch": "CSE",
+      "id": "227WmvLhEqw"
     }
-  ]
-  
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <style>
+        body{
+            padding: 10px;
+        }
+        .card{
+            border: 2px solid black;
+        }
+        #container{
+            border: 2px solid black;
+        }
+        #inputcon{
+             border: 2px solid black;
+             padding: 10px;
+             justify-content: center;
+
+        }
+    </style>
+    <link rel="stylesheet" href="./Admin.css">
+</head>
+<body>
+    <a href="index.html">BACK</a>
+    <div id="inputcon">
+        <label for="id">Id:</label>
+        <input type="number" placeholder="Id" id="id" disabled><br><br>
+        <label for="Name">Name:</label>
+        <input type="text" placeholder="Enter Name" id="Name"><br><br>
+        <label for="Number">Phone Number:</label>
+        <input type="number" placeholder="Enter PhoneNumber" id="number"><br><br>
+        <label for="branch">Branch:</label>
+        <input type="text" placeholder="Enter Branch" id="Branch"><br><br>
+        <button id="save" onclick="savedata()">save</button>
+    </div>
+    <div id="container">
+    </div>
+    <button onclick="showForm()" id="addUser">Add User</button>
+    <script src="./Admin.js"></script>
+</body>
+</html>

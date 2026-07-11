@@ -1,0 +1,128 @@
+{
+  "Users": [
+    {
+      "Name": "Sahithya",
+      "PhoneNum": "123456789",
+      "Branch": "ECE",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "Name": "Srinithya",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "3",
+      "Name": "Ramyasri",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "EEE"
+    },
+    {
+      "id": "4",
+      "Name": "Honey",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "5",
+      "Name": "Lucky",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "6",
+      "Name": "sai",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "Name": "Sahithya",
+      "PhoneNum": "123456789",
+      "Branch": "ECE",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "Name": "Srinithya",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "3",
+      "Name": "Ramyasri",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "EEE"
+    },
+    {
+      "id": "4",
+      "Name": "Honey",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "5",
+      "Name": "Lucky",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "6",
+      "Name": "sai",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "Name": "Sahithya",
+      "PhoneNum": "123456789",
+      "Branch": "ECE",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "Name": "Srinithya",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "3",
+      "Name": "Ramyasri",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "EEE"
+    },
+    {
+      "id": "4",
+      "Name": "Honey",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "5",
+      "Name": "Lucky",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    },
+    {
+      "id": "6",
+      "Name": "sai",
+      "password": "123",
+      "PhoneNum": "123456789",
+      "Branch": "CSE"
+    }
+  ]
+  
+}
